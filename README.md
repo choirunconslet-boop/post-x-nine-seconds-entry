@@ -13,6 +13,8 @@ The video counts down 9 to 1 as entries keep landing, one per second, then hits
 The last entry is this video itself. It closes on make.fun's referral end card
 with referral code `j32a98da` — https://make.fun/r/j32a98da
 
-The post on X (video posted natively) is named in `POST.json`. `main.ts`
+The post on X (video posted natively) is named in `POST.json`. It was posted
+on 30 Nov 2026 from @Ncor321 carrying play code `makefun-sail-halibut-dawn`.
+`main.ts`
 (Node 22, standard library only) copies `POST.json` to the output directory,
 where the gate reads it.
